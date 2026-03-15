@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Mitos del Mundo</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+    <header>
+        <h1>📬 Contacto</h1>
+        <p>¿Qué mitología te gustaría que agreguemos?</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="griega.html">Griega</a></li>
+            <li><a href="nordica.html">Nórdica</a></li>
+            <li><a href="egipcia.html">Egipcia</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="formulario">
+            <h2>Formulario de sugerencias</h2>
+            <form action="http://www2.gonzalonazareno.org/josedom/resultado.php" method="post">
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required><br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <label for="edad">Edad:</label>
+                    <input type="number" id="edad" name="edad" min="1" max="120"><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tu opinión</legend>
+                    
+                    <label for="mitologia">Mitología favorita:</label>
+                    <select id="mitologia" name="mitologia">
+                        <option value="griega">Griega</option>
+                        <option value="nordica">Nórdica</option>
+                        <option value="egipcia">Egipcia</option>
+                        <option value="otra">Otra</option>
+                    </select><br><br>
+
+                    <label>¿Recomendarías esta página?</label><br>
+                    <input type="radio" name="recomienda" value="si"> Sí<br>
+                    <input type="radio" name="recomienda" value="no"> No<br><br>
+
+                    <label for="comentarios">Comentarios:</label><br>
+                    <textarea id="comentarios" name="comentarios" rows="4" cols="50"></textarea><br><br>
+
+                    <label>
+                        <input type="checkbox" name="newsletter" value="si">
+                        Quiero recibir novedades por email
+                    </label><br><br>
+
+                    <input type="submit" value="Enviar sugerencia">
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Mitos del Mundo</p>
+    </footer>
+</body>
+</html>
